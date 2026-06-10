@@ -1,0 +1,8 @@
+name: RebarRank
+version: 0.1.0
+main: org.metamechanists.RebarRank
+load: STARTUP
+depend:
+  - Rebar
+  - LuckPerms
+api-version: 1.21.11

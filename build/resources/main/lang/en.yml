@@ -1,0 +1,70 @@
+addon: "RebarRank"
+
+cost1: "Cost: <white>%cost%"
+cost2: "Cost: <white>%cost%<gray>/<white>%points%"
+click-to-see-requirements: "<arrow> <insn>Click</insn> to see requirements"
+
+ranks-page: "Ranks"
+
+rank-items-info: "Have all the items in your inventory at the same time to rank up"
+rank-items-title: "Ranks"
+
+rankup-broadcast: "<white>%player% <gray>has ranked up to %rank%<white>!"
+
+ranks:
+  venus:
+    key: venus
+    name: "<#662c00>Venus"
+    lore: |-
+      <arrow> 3 homes
+      <arrow> <gray>Change your nickname with <#ef9b40>/nick
+      <arrow> <gray>Scroll through paintings with <#ef9b40>shift right click
+
+  earth:
+    key: earth
+    name: "<#206cf8>Earth"
+    lore: |-
+      <arrow> 4 homes
+      <arrow> Keep XP on death
+      <arrow> Equip any item as a hat with <#ef9b40>/hat
+      <arrow> <gray>Turn nuggets into ingots into blocks with <#ef9b40>/condense
+      <arrow> <gray>Turn blocks into ingots into nuggets with <#ef9b40>/uncondense
+
+  mars:
+    key: mars
+    name: "<#c8481e>Mars"
+    lore: |-
+      <arrow> 5 homes
+      <arrow> Keep inventory on death
+
+  jupiter:
+    key: jupiter
+    name: "<#ffc34d>Jupiter"
+    lore: |-
+      <arrow> 6 homes
+      <arrow> Edit signs with <#ef9b40>shift right click
+      <arrow> Use colors in books and signs
+  
+  saturn:
+    key: saturn
+    name: "<#e8e859>Saturn"
+    lore: |-
+      <arrow> 8 homes
+      <arrow> Use colors in your nickname
+      <arrow> Change your weather with <#ef9b40>/pweather
+      <arrow> Change your time with <#ef9b40>/ptime
+
+  uranus:
+    key: uranus
+    name: "<#b3e6ff>Uranus"
+    lore: |-
+      <arrow> 10 homes
+      <arrow> Use colors in chat
+      <arrow> Stop mobs from targeting you in <#ef9b40>/notarget
+
+  neptune:
+    key: neptune
+    name: "<#00ace6>Neptune"
+    lore: |-
+      <arrow> Infinite homes
+      <arrow> Automatically build symmetrically with <#ef9b40>/mirror

@@ -1,0 +1,32 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 68916,
+      "minecraft:walk_one_cm": 6554,
+      "minecraft:leave_game": 18,
+      "minecraft:walk_under_water_one_cm": 274,
+      "minecraft:play_time": 68916,
+      "minecraft:jump": 901,
+      "minecraft:time_since_death": 68916,
+      "minecraft:drop": 8,
+      "minecraft:sprint_one_cm": 58918,
+      "minecraft:total_world_time": 68916,
+      "minecraft:fly_one_cm": 406859,
+      "minecraft:walk_on_water_one_cm": 660,
+      "minecraft:sneak_time": 382
+    },
+    "minecraft:picked_up": {
+      "minecraft:book": 3,
+      "minecraft:brick": 3,
+      "minecraft:black_wool": 1,
+      "minecraft:mutton": 2
+    },
+    "minecraft:dropped": {
+      "minecraft:book": 3,
+      "minecraft:mutton": 2,
+      "minecraft:brick": 3,
+      "minecraft:black_wool": 1
+    }
+  },
+  "DataVersion": 4671
+}

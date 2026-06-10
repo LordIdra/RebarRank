@@ -1,0 +1,65 @@
+ranks:
+  - key: venus
+    icon: minecraft:brown_concrete
+    items:
+      - pylon:pit_kiln
+      - pylon:bronze_ingot
+    requirements:
+      - group.default
+    rewards:
+      - group.venus
+
+  - key: earth
+    icon: minecraft:blue_concrete
+    items:
+      - pylon:hydraulic_motor
+    requirements:
+      - group.venus
+    rewards:
+      - group.earth
+
+  - key: mars
+    icon: minecraft:orange_terracotta
+    items:
+      - pylon:liselette_conductor
+    requirements:
+      - group.earth
+    rewards:
+      - group.mars
+
+  - key: jupiter
+    icon: minecraft:yellow_concrete
+    items:
+      - pylon:bloomery
+    requirements:
+      - group.mars
+    rewards:
+      - group.jupiter
+
+  - key: saturn
+    icon: minecraft:yellow_terracotta
+    items:
+      - pylon:steel_ingot
+      - pylon:internal_combustion_engine
+    requirements:
+      - group.jupiter
+    rewards:
+      - group.saturn
+
+  - key: uranus
+    icon: minecraft:light_blue_concrete
+    items:
+      - pylon:smeltery
+    requirements:
+      - group.saturn
+    rewards:
+      - group.uranus
+
+  - key: neptune
+    icon: minecraft:light_blue_terracotta
+    items:
+      - pylon:health_talisman_palladium
+    requirements:
+      - group.uranus
+    rewards:
+      - group.neptune

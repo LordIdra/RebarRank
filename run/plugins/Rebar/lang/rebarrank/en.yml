@@ -1,0 +1,25 @@
+addon: RebarRank
+cost1: 'Cost: <white>%cost%'
+cost2: 'Cost: <white>%cost%<gray>/<white>%points%'
+click-to-see-requirements: <arrow> <insn>Click</insn> to se e requirements
+ranks-page: Ranks
+rank-items-info: Have all the items in your inventory at the same time to rank up
+rank-items-title: Ranks
+rankup-broadcast: <white>%player% <gray>has ranked up to %rank%<white>!
+ranks:
+  venus:
+    key: venus
+    name: <#662c00>Venus
+    lore: |-
+      <arrow> 3 homes
+      <arrow> <gray>Change your nickname with <#ef9b40>/nick
+      <arrow> <gray>Scroll through paintings with <#ef9b40>shift right click
+  earth:
+    key: earth
+    name: <#206cf8>Earth
+    lore: |-
+      <arrow> 4 homes
+      <arrow> Keep XP on death
+      <arrow> Equip any item as a hat with <#ef9b40>/hat
+      <arrow> <gray>Turn nuggets into ingots into blocks with <#ef9b40>/condense
+      <arrow> <gray>Turn blocks into ingots into nuggets with <#ef9b40>/uncondense
